@@ -1,0 +1,48 @@
+﻿# Kriptoloji-Algoritmalar-
+
+ Doğrusal Kaydırma (Sezar Şifreleme)
+
+Her harf alfabetik sıraya göre belirli bir sayıda kaydırılır.
+
+Örnek: “A” harfi 3 kaydırılırsa “D” olur.
+
+Permütasyon
+
+Metindeki karakterlerin belirli bir sıraya göre yeniden dizilmesi.
+
+Metni karıştırarak okunabilirliğini azaltır.
+
+Rota Şifreleme
+
+Harfler belirli bir adım veya rota sayısına göre değiştirilir.
+
+Özellikle döngüsel veya matris tabanlı sistemlerde kullanılır.
+
+Vigenère Şifreleme
+
+Metin bir anahtar kelime kullanılarak harf harf kaydırılır.
+
+Tek bir kaydırmadan ziyade anahtar uzunluğuna göre değişir.
+
+Yerdeğiştirme (Substitution)
+
+Her karakter, başka bir karakter ile değiştirilir.
+
+Basit veya karmaşık harf eşlemeleri ile yapılabilir.
+
+Yerine Koyma (Replacement)
+
+Belirli karakterler veya kelimeler farklı semboller veya harflerle değiştirilir.
+
+Zigzag Şifreleme
+
+Metin bir zigzag (zig-zag) deseni üzerinden yazılır ve okunur.
+
+Mesajın doğru şekilde çözülmesi için zigzag boyutu bilinmelidir.
+
+Kullanım:
+
+Bu projedeki kodlar, metinlerin şifrelenmesi ve çözülmesi için kullanılabilir.
+
+Her algoritmanın ayrı bir dosyası veya fonksiyonu bulunur ve örnek kullanım ile test edilebilir.
+
